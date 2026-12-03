@@ -1,0 +1,26 @@
+project:
+  type: default
+  output-dir: docs
+  render:
+    - index.qmd
+
+lang: pt
+
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    toc-title: "Sumário"
+    number-sections: true
+    code-fold: true
+    code-summary: "Mostrar código"
+    code-tools: true
+    theme: cosmo
+    fig-width: 7
+    fig-height: 4.5
+    fig-align: center
+
+execute:
+  echo: true
+  warning: false
+  message: false
