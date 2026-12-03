@@ -17,19 +17,3 @@ O relatório publicado está disponível pelo GitHub Pages, no endereço deste r
 | `dados/student-por.csv` | Banco de dados usado (separador `;`) |
 | `dados/student.txt` | Documentação original das variáveis |
 | `docs/` | Relatório renderizado em HTML, publicado pelo GitHub Pages |
-
-## Como reproduzir
-
-Requisitos: [R](https://www.r-project.org/) (≥ 4.1), [Quarto](https://quarto.org/) (≥ 1.4) e os pacotes R abaixo.
-
-```r
-install.packages(c("ggplot2", "dplyr", "tidyr", "knitr", "rmarkdown"))
-```
-
-No terminal, dentro da pasta do repositório:
-
-```bash
-quarto render
-```
-
-O HTML é gerado em `docs/index.html`. Todos os números, tabelas e gráficos do relatório são produzidos pelo código do `index.qmd`.
