@@ -33,7 +33,3 @@ quarto render
 ```
 
 O HTML é gerado em `docs/index.html`. Todos os números, tabelas e gráficos do relatório são produzidos pelo código do `index.qmd`.
-
-## Fonte dos dados
-
-Cortez, P. & Silva, A. (2008). *Using Data Mining to Predict Secondary School Student Performance*. UCI Machine Learning Repository: <https://archive.ics.uci.edu/dataset/320/student+performance> (licença CC BY 4.0).
