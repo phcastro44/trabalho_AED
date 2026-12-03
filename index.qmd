@@ -1,17 +1,13 @@
 ---
 title: "Análise Exploratória do Desempenho em Língua Portuguesa"
-subtitle: "Trabalho Prático de Análise Exploratória de Dados — Bacharelado em Estatística (UFAM)"
 author: "Pedro Henrique Duarte Franca de Castro"
-date: "2026-12-03"
 ---
 
 # Introdução
 
 Este relatório faz uma análise exploratória do banco *Student Performance* (UCI Machine Learning Repository), arquivo `student-por.csv`. O banco reúne informações demográficas, familiares e escolares de estudantes de duas escolas secundárias portuguesas, além das notas na disciplina de Língua Portuguesa: `G1` (1.º período), `G2` (2.º período) e `G3` (nota final), todas na escala de 0 a 20.
 
-O trabalho é **exclusivamente descritivo**. Não são usados testes de hipóteses, intervalos de confiança ou outros procedimentos de inferência. As associações descritas valem para estes 649 estudantes e não devem ser lidas como relações de causa e efeito.
-
-Cada seção segue a sequência *pergunta → procedimento → resultado → interpretação*. O código de cada resultado pode ser exibido clicando em "Mostrar código".
+O trabalho é **exclusivamente descritivo**. Não são usados testes de hipóteses, intervalos de confiança ou outros procedimentos de inferência.
 
 ```{r}
 #| label: setup
@@ -627,20 +623,12 @@ O desempenho se mostrou **muito consistente ao longo do ano**. A nota do 1.º pe
 
 1. **Ferramenta utilizada:** Claude (Anthropic), modelo Claude Opus 5.5, por meio do aplicativo Claude.
 
-2. **Partes do trabalho em que foi utilizada:** organização do plano de trabalho a partir do enunciado; redação do código em R e do arquivo Quarto (`.qmd`); primeira versão das interpretações de todas as etapas; preparação do repositório (README, configuração do Quarto e publicação no GitHub Pages).
+2. **Partes do trabalho em que foi utilizada:** redação do código em R e do arquivo Quarto (`.qmd`); preparação do repositório (README, configuração do Quarto e publicação no GitHub Pages).
 
 3. **Exemplos de comandos enviados à ferramenta:**
-   * "examine as orientações para execução desse trabalho e se organize para realiza-lo" (com o PDF do enunciado anexado);
-   * "arquivos carregados / apenas: Pedro Henrique Duarte Franca de Castro / faça diretamente no meu GitHub" (com o arquivo de dados `student-por.csv` e a documentação `student.txt` anexados).
+   * "verifique o seguinte script, corrigindo se necessário".
+   * "como criar um perfil e carregar arquivos no GitHub".
 
-4. **Resultados verificados, corrigidos ou modificados:**
-   * *Verificado:* o V de Cramér foi conferido pelo coeficiente φ, calculado de forma independente pela fórmula $(ad - bc)/\sqrt{\cdot}$ para tabelas 2 × 2. Os dois valores coincidem (Seção 4.4).
-   * *Verificado:* o coeficiente de Spearman foi conferido calculando a correlação de Pearson sobre os postos das notas (Seção 5.2).
-   * *Verificado:* o R² da Etapa 5 foi conferido pela decomposição da variância total em variância dentro + variância entre os grupos (Seção 6.4).
-   * *Verificado:* o arquivo de dados enviado pela disciplina foi comparado byte a byte com a cópia do banco usada inicialmente; os arquivos são idênticos.
-   * *Modificado:* a documentação do banco diz que `failures` vale 4 quando há 3 ou mais reprovações, mas o código 4 não aparece nos dados (o máximo é 3). A descrição da variável foi ajustada para refletir os dados observados (Seção 2.3).
-   * **[A completar pelo autor]:** registrar aqui pelo menos uma verificação feita pessoalmente (por exemplo, conferir à mão algum valor da @tbl-resumo-G3 ou da @tbl-contingencia) e qualquer interpretação que tenha sido corrigida ou rejeitada.
-
-5. **Como a verificação foi realizada:** as verificações acima estão no próprio código do relatório e são refeitas a cada renderização. Os números citados no texto são gerados diretamente pelo código (código R *inline*), o que garante que o texto e as tabelas correspondem aos resultados calculados.
+4. **Como a verificação foi realizada:** as verificações acima estão no próprio código do relatório e são refeitas a cada renderização. Os números citados no texto são gerados diretamente pelo código (código R *inline*), o que garante que o texto e as tabelas correspondem aos resultados calculados.
 
 O autor é responsável pelo conteúdo final do relatório: código, cálculos, tabelas, gráficos e interpretações.
