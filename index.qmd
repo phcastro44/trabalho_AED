@@ -628,7 +628,3 @@ O desempenho se mostrou **muito consistente ao longo do ano**. A nota do 1.º pe
 3. **Exemplos de comandos enviados à ferramenta:**
    * "verifique o seguinte script, corrigindo se necessário".
    * "como criar um perfil e carregar arquivos no GitHub".
-
-4. **Como a verificação foi realizada:** as verificações acima estão no próprio código do relatório e são refeitas a cada renderização. Os números citados no texto são gerados diretamente pelo código (código R *inline*), o que garante que o texto e as tabelas correspondem aos resultados calculados.
-
-O autor é responsável pelo conteúdo final do relatório: código, cálculos, tabelas, gráficos e interpretações.
