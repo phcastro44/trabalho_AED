@@ -1,6 +1,27 @@
 ---
-title: "Análise Exploratória do Desempenho em Língua Portuguesa"
+title: "Análise Exploratória de Dados"
+subtitle: "Desempenho em Língua Portuguesa"
 author: "Pedro Henrique Duarte Franca de Castro"
+format:
+  html:
+    theme: cosmo
+    css: relatorio-profissional.css
+    toc: false
+    number-sections: true
+    code-fold: true
+    code-summary: "Mostrar código R"
+    code-copy: true
+    code-overflow: wrap
+    smooth-scroll: true
+    embed-resources: true
+    df-print: paged
+    fig-width: 7.2
+    fig-height: 4.2
+lang: pt-BR
+execute:
+  warning: false
+  message: false
+editor: visual
 ---
 
 # Introdução
