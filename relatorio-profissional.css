@@ -1,0 +1,120 @@
+/* Estilo do relatório — Análise Exploratória de Dados */
+
+:root {
+  --cor-principal: #1f4e79;
+  --cor-destaque: #2e75b6;
+  --cor-texto: #222831;
+  --cor-suave: #5f6b7a;
+  --cor-borda: #d9dee5;
+  --cor-fundo-suave: #f5f7fa;
+}
+
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: var(--cor-texto);
+}
+
+/* Largura confortável de leitura */
+main.content, #quarto-content main {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+p { text-align: justify; hyphens: auto; }
+
+/* Cabeçalho */
+#title-block-header {
+  border-bottom: 3px solid var(--cor-principal);
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+#title-block-header .title {
+  color: var(--cor-principal);
+  font-weight: 700;
+  font-size: 2.2rem;
+  margin-bottom: 0.2rem;
+}
+#title-block-header .subtitle {
+  color: var(--cor-destaque);
+  font-weight: 400;
+  font-size: 1.35rem;
+}
+#title-block-header .quarto-title-meta-heading { color: var(--cor-suave); }
+
+/* Títulos de seção */
+h1, h2, h3 { color: var(--cor-principal); font-weight: 650; }
+h1:not(.title) {
+  font-size: 1.6rem;
+  margin-top: 2.6rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--cor-borda);
+}
+h2 { font-size: 1.28rem; margin-top: 1.8rem; }
+h3 { font-size: 1.1rem; margin-top: 1.4rem; }
+.header-section-number { color: var(--cor-destaque); margin-right: 0.35rem; }
+
+/* Tabelas */
+table {
+  font-size: 0.92rem;
+  border-collapse: collapse;
+  margin: 0.8rem auto 1.4rem auto;
+}
+table thead th, .table > thead > tr > th {
+  background: var(--cor-principal) !important;
+  color: #fff !important;
+  font-weight: 600;
+  border: none !important;
+  padding: 0.45rem 0.7rem !important;
+}
+table tbody td {
+  padding: 0.38rem 0.7rem !important;
+  border-top: 1px solid var(--cor-borda) !important;
+}
+table tbody tr:nth-child(even) > * { background: var(--cor-fundo-suave) !important; --bs-table-accent-bg: transparent; }
+table tbody tr:nth-child(odd) > * { --bs-table-accent-bg: transparent; }
+
+/* Legendas de tabelas e figuras */
+caption, .table-caption, .figure-caption, figcaption {
+  color: var(--cor-suave);
+  font-size: 0.92rem;
+  text-align: left;
+  caption-side: top;
+  margin-bottom: 0.4rem;
+}
+figcaption { caption-side: bottom; margin-top: 0.5rem; text-align: center; }
+
+/* Figuras */
+.quarto-figure img, figure img {
+  border: 1px solid var(--cor-borda);
+  border-radius: 6px;
+  padding: 6px;
+  background: #fff;
+}
+
+/* Blocos de código recolhidos */
+details.code-fold > summary {
+  color: var(--cor-destaque);
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+div.sourceCode {
+  background: var(--cor-fundo-suave);
+  border: 1px solid var(--cor-borda);
+  border-radius: 6px;
+}
+
+/* Fórmulas */
+.math.display { font-size: 1.05rem; }
+
+/* Destaques em listas */
+li { margin-bottom: 0.25rem; }
+strong { color: #10263d; }
+
+/* Impressão */
+@media print {
+  details.code-fold { display: none; }
+  h1:not(.title) { page-break-after: avoid; }
+}
